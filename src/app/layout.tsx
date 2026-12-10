@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Newsreader, Schibsted_Grotesk, IBM_Plex_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/react";
-import { DEFAULT_SOCIAL_IMAGE, SITE_URL } from "@/lib/site";
+import { DEFAULT_SOCIAL_IMAGE, SHORT_BIO, SITE_URL } from "@/lib/site";
 import "./globals.css";
 import "./v4.css";
 import "./content.css";
@@ -28,9 +28,8 @@ const plex = IBM_Plex_Mono({
   display: "swap",
 });
 
-const TITLE = "Michael Scott Cohen — Builder, Operator, Investor";
-const DESCRIPTION =
-  "Michael Scott Cohen is a New York founder, operator, investor, and co-founder of Harper+Scott. Watch recent videos, read selected posts, and subscribe to The Operator's Note.";
+const TITLE = "Michael Scott Cohen | Serial Entrepreneur and Operator";
+const DESCRIPTION = SHORT_BIO;
 
 const entityGraph = {
   "@context": "https://schema.org",
@@ -40,10 +39,12 @@ const entityGraph = {
       "@id": `${SITE_URL}/#person`,
       name: "Michael Scott Cohen",
       url: `${SITE_URL}/`,
+      mainEntityOfPage: { "@id": `${SITE_URL}/#profile` },
       image: `${SITE_URL}/images/michael-hero-latest.jpg`,
       description: DESCRIPTION,
-      jobTitle: "Founder, operator, and investor",
+      jobTitle: "Serial entrepreneur, operator, and author",
       sameAs: [
+        "https://profile.google/@michaelscottcohen_official",
         "https://www.linkedin.com/in/mcohen3/",
         "https://www.instagram.com/michaelscottcohen_official/",
         "https://www.youtube.com/@michaelscottcohen",
@@ -51,11 +52,14 @@ const entityGraph = {
         "https://x.com/TheMichaelCohen",
         "https://www.crunchbase.com/person/michael-scott-cohen",
       ],
-      award: "2023 Advertising Specialty Institute Distributor Entrepreneur of the Year",
+      award: "2023 Counselor Distributor Entrepreneurs of the Year",
       knowsAbout: [
         "Entrepreneurship",
         "Business operations",
+        "Customer acquisition",
+        "Pricing",
         "Branded merchandise",
+        "Merchandise sales",
         "Consumer packaged goods",
         "Artificial intelligence",
       ],
@@ -63,6 +67,7 @@ const entityGraph = {
         "https://members.asicentral.com/news/web-exclusive/july-2023/distributor-entrepreneurs-of-the-year-2023-jon-alagem-michael-scott-cohen-harper-plus-scott/",
         "https://www.businessinsider.com/harper-scott-john-howard-lew-frankfort-coach-sephora-swag-2019-9",
         "https://www.prnewswire.com/news-releases/blue-monkey-beverage-acquires-local-weather-sports-drink-302702909.html",
+        "https://www.ppai.org/media-hub/harper-scott-co-founder-shares-playbook-for-merch-sellers/",
       ],
     },
     {
@@ -107,7 +112,7 @@ export const metadata: Metadata = {
     description: DESCRIPTION,
     images: [DEFAULT_SOCIAL_IMAGE],
   },
-  authors: [{ name: "Michael Scott Cohen" }],
+  authors: [{ name: "Michael Scott Cohen", url: `${SITE_URL}/` }],
   creator: "Michael Scott Cohen",
   publisher: "Michael Scott Cohen",
   robots: {

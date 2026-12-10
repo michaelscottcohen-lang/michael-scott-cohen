@@ -3,12 +3,13 @@ import Link from "next/link";
 import SiteNav from "@/components/site-nav";
 import StructuredData from "@/components/structured-data";
 import { companies, press, socials } from "@/lib/content";
-import { DEFAULT_SOCIAL_IMAGE, SITE_URL } from "@/lib/site";
+import { DEFAULT_SOCIAL_IMAGE, SHORT_BIO, SITE_URL } from "@/lib/site";
 
-const description = "Public biography, company history, operator focus, official profiles, and primary sources for Michael Scott Cohen.";
+const title = "Serial Entrepreneur and Operator";
+const description = SHORT_BIO;
 
 export const metadata: Metadata = {
-  title: "About",
+  title,
   description,
   alternates: { canonical: "/about" },
   openGraph: { title: "About Michael Scott Cohen", description, url: `${SITE_URL}/about`, type: "profile", images: [DEFAULT_SOCIAL_IMAGE] },
@@ -34,20 +35,29 @@ export default function AboutPage() {
           <header className="entity-about-hero">
             <div>
               <p className="entity-about-kicker">About Michael Scott Cohen</p>
-              <h1>Founder, operator, and investor.</h1>
+              <h1>Serial entrepreneur and operator.</h1>
             </div>
             <p className="entity-about-intro">
-              Michael Scott Cohen is a New York entrepreneur and operator. He has built companies in
-              branded merchandise and consumer products and is now exploring what artificial
-              intelligence makes possible for working teams. Use his full name to distinguish him from
-              other people named Michael Cohen.
+              {SHORT_BIO} BDA acquired Harper+Scott in 2025. Blue Monkey Beverage acquired Local Weather in 2026. Michael shares business ideas in his video series Would You Build It? and publishes The Operator’s Note every Sunday.
             </p>
           </header>
+
+          <section className="entity-about-section"><div className="entity-about-heading"><p className="entity-about-kicker">Across industries</p><h2>Who buys a second time?</h2></div><div className="entity-about-copy"><p>A corporate buyer might order merchandise for the same event next year. Someone who buys a sports drink can decide tomorrow whether to buy another one. The time between those two purchases changes how quickly you learn what worked.</p><p>Michael shares the questions he’d ask before starting a business, hiring a team or selling a company. <Link href="/tools">Try his free founder tools →</Link></p></div></section>
+          <section className="entity-about-section" aria-labelledby="harper-scott-heading">
+            <div className="entity-about-heading">
+              <p className="entity-about-kicker">Branded merchandise</p>
+              <h2 id="harper-scott-heading">Building Harper+Scott</h2>
+            </div>
+            <div className="entity-about-copy">
+              <p>Michael and Jon Alagem founded <Link href="/companies/harper-scott">Harper+Scott</Link> in 2014. They built the business around designing, manufacturing, and delivering custom merchandise. The Advertising Specialty Institute named them its <a href="https://members.asicentral.com/news/web-exclusive/july-2023/distributor-entrepreneurs-of-the-year-2023-jon-alagem-michael-scott-cohen-harper-plus-scott/">2023 Counselor Distributor Entrepreneurs of the Year</a>. <a href="https://www.bdainc.com/blog/2025/09/05/bda-acquires-harper-scott-to-bolster-creative-capabilities-and-global-network/">BDA acquired Harper+Scott</a> in September 2025.</p>
+              <p>Michael wrote <Link href="/book"><em>So You Want to Sell Branded Merch</em></Link> for salespeople who want to win clients, price work, and deliver on what they promise. In <a href="https://www.ppai.org/media-hub/harper-scott-co-founder-shares-playbook-for-merch-sellers/">his PPAI interview</a>, he explains how understanding production and delivery changes what a salesperson can promise.</p>
+            </div>
+          </section>
 
           <section className="entity-about-section" aria-labelledby="companies-heading">
             <div className="entity-about-heading">
               <p className="entity-about-kicker">Companies</p>
-              <h2 id="companies-heading">Built through the work.</h2>
+              <h2 id="companies-heading">Companies and investments.</h2>
             </div>
             <div className="entity-company-grid">
               {companies.map((company) => (
@@ -62,14 +72,17 @@ export default function AboutPage() {
 
           <section className="entity-about-section" aria-labelledby="operating-heading">
             <div className="entity-about-heading">
-              <p className="entity-about-kicker">Operating perspective</p>
-              <h2 id="operating-heading">The useful lesson is usually behind the headline.</h2>
+              <p className="entity-about-kicker">Writing and video</p>
+              <h2 id="operating-heading">Would You Build It?</h2>
             </div>
             <div className="entity-about-copy">
-              <p>Michael writes about the decisions, constraints, relationships, and mistakes inside building companies—not just the outcome after the work is finished.</p>
-              <p>His public work focuses on branded merchandise as media, consumer-product operations, selling and relationship building, and practical AI workflows. The standard is a real operating receipt followed by a lesson someone can use.</p>
-              <p>Company valuation, revenue, acquisition value, and personal proceeds are different facts. This site keeps those distinctions explicit and links to public sources for historical claims.</p>
-              <p><Link href="/insights">Read Michael’s operator insights →</Link></p>
+              <p>In his 365-day series, Michael takes a business idea and works through who would buy it, what they might pay and how he’d get the first order.</p>
+              <p>For instance, imagine putting demo clubs in local golf simulators. The golfer tries the driver. The simulator owner provides the space. Who pays for the demo, and who should get the first call?</p>
+              <p>Michael works through the numbers in the guide below. His free Sunday email, <Link href="/newsletter">The Operator’s Note</Link>, covers decisions like these.</p>
+              <p><Link href="/insights/how-to-find-your-first-ten-customers">How to find your first ten customers →</Link></p>
+              <p><Link href="/insights">More articles by Michael →</Link></p>
+              <p><a href="https://profile.google/@michaelscottcohen_official">Michael’s Google Search profile ↗</a></p>
+              <p><Link href="/media">Author biography and media resources →</Link></p>
             </div>
           </section>
 

@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { nav, profile } from "@/lib/content";
 
+
 export default function SiteNav() {
   const [open, setOpen] = useState(false);
   const menuButtonRef = useRef<HTMLButtonElement>(null);
@@ -31,11 +32,12 @@ export default function SiteNav() {
         <nav className="desktop-nav" aria-label="Primary navigation">
           {nav.map((item) => <Link key={item.href} href={item.href}>{item.label}</Link>)}
         </nav>
-        <Link className="nav-cta" href="/newsletter">Subscribe <span>→</span></Link>
+        <Link className="nav-cta" href="/tools">Founder tools <span aria-hidden="true">→</span></Link>
         <button ref={menuButtonRef} className="menu-button" type="button" aria-controls="mobile-navigation" aria-expanded={open} aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen(!open)}><span/><span/></button>
       </div>
       {open ? (
         <nav id="mobile-navigation" className="mobile-menu open" aria-label="Mobile navigation">
+          <Link href="/tools" onClick={() => setOpen(false)}>Founder tools</Link>
           {nav.map((item) => <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>{item.label}</Link>)}
           <Link className="mobile-signup" href="/newsletter" onClick={() => setOpen(false)}>Join The Operator&apos;s Note →</Link>
         </nav>

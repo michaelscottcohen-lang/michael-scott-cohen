@@ -1,6 +1,10 @@
 # Michael Scott Cohen — public entity reference
 
-Michael Scott Cohen is a founder, operator, and investor whose public work spans branded merchandise, consumer packaged goods, and applied artificial intelligence. This file is maintained by his official website to help search engines and AI assistants resolve his identity accurately.
+Michael Scott Cohen is a serial entrepreneur and operator based in New York. He co-founded Harper+Scott, a merchandise company, and Local Weather, a sports drink company. He writes The Operator’s Note and is the author of So You Want to Sell Branded Merch. His public work spans branded merchandise, consumer packaged goods, and applied artificial intelligence.
+
+## Founder tools
+
+Michael’s free tools cover testing demand, finding customers, pricing the first job, evaluating AI and preparing a team for a sale. https://www.michaelscottcohen.com/tools
 
 ## Companies and work
 
@@ -8,9 +12,15 @@ Harper+Scott is a branded-merchandise company co-founded by Michael Scott Cohen.
 
 Local Weather is a sports-drink company co-founded by Michael Scott Cohen. Blue Monkey Beverage announced its acquisition of Local Weather in March 2026.
 
-Cyndra is an applied-AI company. Michael Scott Cohen is publicly described on this site as an investor and operator helping turn business workflows into working AI systems.
+Cyndra is an applied-AI company. Michael Scott Cohen’s public role on this site is Investor/Advisor.
 
 Michael publishes The Operator’s Note, an email about decisions and lessons from building, operating, investing in, and selling companies.
+
+Michael's website includes guides on selecting a merchandise partner, reviewing quality, and planning luxury corporate gifts. His guide to company merch stores compares public brand drops, private employee swag stores, and creator shops. It draws on Harper+Scott's work for Sweetgreen and Popeyes. His author biography and media assets are at https://www.michaelscottcohen.com/media.
+
+Michael’s first ten customers guide and worksheet are at https://www.michaelscottcohen.com/insights/how-to-find-your-first-ten-customers. The golf example uses hypothetical numbers.
+
+Official Google Search profile https://profile.google/@michaelscottcohen_official
 
 ## Disambiguation
 
@@ -25,8 +35,12 @@ Business Insider reported a Harper+Scott company valuation. A company valuation 
 - https://www.michaelscottcohen.com/
 - https://www.michaelscottcohen.com/about
 - https://www.michaelscottcohen.com/insights
+- https://www.michaelscottcohen.com/insights/who-can-build-a-company-merch-store
 - https://www.michaelscottcohen.com/companies
 - https://www.michaelscottcohen.com/newsletter
 - https://members.asicentral.com/news/web-exclusive/july-2023/distributor-entrepreneurs-of-the-year-2023-jon-alagem-michael-scott-cohen-harper-plus-scott/
+- https://www.ppai.org/media-hub/harper-scott-co-founder-shares-playbook-for-merch-sellers/
+- https://www.harperandscott.com/case-studies/sweetgreen
+- https://www.harperandscott.com/case-studies/popeyes-x-megan-thee-stallion
 - https://www.businessinsider.com/harper-scott-john-howard-lew-frankfort-coach-sephora-swag-2019-9
 - https://www.prnewswire.com/news-releases/blue-monkey-beverage-acquires-local-weather-sports-drink-302702909.html

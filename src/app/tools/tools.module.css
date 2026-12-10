@@ -1,0 +1,35 @@
+.page{max-width:1130px;padding:clamp(24px,5vw,70px) clamp(18px,5vw,55px);margin:auto;color:#132f46;font:17px/1.55 var(--font-schibsted),Arial,sans-serif;overflow-wrap:anywhere}
+.page h1,.page h2{font:400 clamp(42px,6vw,77px)/1.02 var(--font-newsreader),Georgia,serif;letter-spacing:-.037em;margin:20px 0 16px;max-width:850px}
+.page h2{font-size:clamp(27px,3vw,36px);line-height:1.1}
+.page p{margin:12px 0}.page a{text-decoration:underline;text-underline-offset:4px}
+.page .label{font:500 12px/1.55 var(--font-plex),monospace;letter-spacing:.075em;text-transform:uppercase;color:#255b50;margin-top:28px}
+.lede{max-width:760px;font-size:clamp(18px,2vw,21px)}
+.cards,.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:35px 0}
+.cards a,.panel{padding:clamp(19px,3vw,32px);background:#fffdf8;border:1px solid #c8c7bd;border-radius:8px}
+.cards a{display:flex;flex-direction:column;text-decoration:none}
+.cards a:first-child,.answer{background:#dfede7}
+.cards a:hover{border-color:#195444;box-shadow:0 3px 12px #16362d15}
+.cards .label,.cards p,.panel h2{margin-top:0}
+.cards strong{margin-top:auto;padding-top:10px;font-size:15px;color:#154f45}
+.split{gap:clamp(20px,5vw,65px);align-items:start}.split ol{list-style:decimal;padding-left:1.3em}.split li{margin-bottom:22px;padding-left:.4em}
+.panel label{display:block;margin:14px 0;font-size:15px;font-weight:500}
+.panel input,.panel textarea{display:block;width:100%;background:white;padding:10px;border:1px solid #8b9995;font-size:17px;font-weight:400;border-radius:4px;margin-top:4px}
+.panel .check{display:flex;gap:12px;align-items:flex-start;cursor:pointer}.check input{width:20px;height:20px;flex-shrink:0;accent-color:#164f44}
+.answer{padding:10px 18px}.answer strong{display:block;font-size:20px}
+.panel button{font-size:15px;text-decoration:underline;cursor:pointer;min-height:44px}
+.panel .save{background:#173c38;color:white;padding:12px 18px;text-decoration:none;border-radius:4px}.panel button:disabled{opacity:.55;cursor:default}
+.fine{font-size:13px}.end{border-top:1px solid #b4bab5;padding:28px 0;margin-top:36px}
+.page :focus-visible{outline:3px solid #2663a5;outline-offset:4px}
+@media(max-width:730px){.cards,.split{grid-template-columns:minmax(0,1fr)}}
+/* Keep the breadcrumb and first line below the fixed site navigation. */
+.page{padding-top:110px}
+.page>.label:first-child{margin-top:0}
+@media(max-width:800px){.page{padding-top:94px}}
+.lessons{background:#fffdf8;border:1px solid #d8cdbc;border-top:3px solid #63462f;margin:32px 0 12px;padding:clamp(19px,3vw,28px);scroll-margin-top:96px;color:#262522}
+.lessons .label{margin:0;color:#63462f;letter-spacing:.08em;font-size:11px}
+.lessons .terms{font-size:15px;line-height:1.55}
+.lessons form{width:100%!important;max-width:100%!important;min-width:0!important;margin:16px 0!important;background:transparent!important}
+.lessons form input[type=email]{display:block;background:white!important;color:#262522!important;box-sizing:border-box!important;width:100%!important;min-width:0;border:1px solid #837362!important;padding:12px!important;font-size:16px!important;margin:4px 0 10px}
+.lessons form button[type=submit],.lessons form :global(.formkit-submit){width:100%!important;min-height:46px;background:#513b2a!important;color:#fff!important;border-radius:4px;padding:11px!important;font:600 16px/1.4 var(--font-schibsted),Arial,sans-serif;cursor:pointer}
+.lessons form :global(.formkit-fields){display:block!important}
+.lessons form :global(.formkit-field){margin:0!important}

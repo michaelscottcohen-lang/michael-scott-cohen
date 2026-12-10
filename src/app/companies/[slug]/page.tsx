@@ -53,6 +53,15 @@ export default async function CompanyPage({ params }: Props) {
           "@id": `${url}#company`,
           name: company.name,
           description: company.description,
+          ...(company.slug === "harper-scott" ? {
+            url: "https://www.harperandscott.com/",
+            founder: [{
+              "@type": "Person",
+              "@id": `${SITE_URL}/#person`,
+              name: "Michael Scott Cohen",
+              url: `${SITE_URL}/`,
+            }],
+          } : {}),
           subjectOf: company.sources.map((source) => ({ "@type": "Article", url: source.href })),
         },
         {
@@ -77,6 +86,7 @@ export default async function CompanyPage({ params }: Props) {
           <section>
             <h2>Operating lessons</h2>
             <ul>{company.lessons.map((lesson) => <li key={lesson}>{lesson}</li>)}</ul>
+            {company.slug === "harper-scott" && <p><Link className="text-link" href="/insights/who-can-build-a-company-merch-store">Read the company merch-store guide <span aria-hidden="true">→</span></Link></p>}
           </section>
           <section>
             <h2>Public sources</h2>

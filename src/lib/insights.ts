@@ -1,7 +1,13 @@
+import { merchGuides } from "./merch-guides";
+import { merchPricing } from "./merch-pricing";
+
 export type InsightSection = {
   heading: string;
+  anchor?: string;
   paragraphs: readonly string[];
   bullets?: readonly string[];
+  table?: { caption: string; headers: readonly string[]; rows: readonly (readonly string[])[] };
+  links?: readonly { label: string; href: string }[];
 };
 
 export type Insight = {
@@ -10,12 +16,80 @@ export type Insight = {
   description: string;
   eyebrow: string;
   published: string;
+  updated?: string;
   readTime: string;
   lede: string;
   sections: readonly InsightSection[];
+  download?: { href: string; label: string; id: string; intro?: string };
+  related?: readonly string[];
+  sourceNote?: string;
 };
 
 export const insights: readonly Insight[] = [
+  {
+    slug: "how-to-find-your-first-ten-customers",
+    title: "How I’d find my first ten customers",
+    description: "Michael Scott Cohen walks through a golf business idea, the first call he’d make, what he’d charge for a test and how he’d decide whether to keep going.",
+    eyebrow: "Starting a business",
+    published: "2026-12-09",
+    readTime: "3 min read",
+    lede: "You could get ten golf simulators to say yes to this idea and still have zero customers. I’ll explain.",
+    sections: [
+      {
+        heading: "Who would write the check?",
+        paragraphs: [
+          "Would you spend $600 on a driver you’ve never hit? If you’re a small golf brand selling online, that’s a pretty big problem.",
+          "On Day 70 of my business idea series, I suggested putting demo clubs in independent golf simulators. You’re already there hitting balls. Try the new driver against yours. If you like it, you can order it right there.",
+          "Now, if I were starting this tomorrow, my first instinct would probably be to call the guy who owns the simulator near me. I’d need his permission. But in this version of the business, the golf brand pays me. That changes my first ten calls."
+        ]
+      },
+      {
+        heading: "Write down ten actual names",
+        paragraphs: [
+          "I’d look for smaller brands already spending money on demo days. Pull up their events, see who’s there fitting people for clubs and work your way back to whoever pays for those events. At a small enough company, that might be the founder.",
+          "I want ten different companies and one person at each who can say yes. Next to each name, I’d write down why I think they might care this month. A new driver just came out. Their closest demo day is two hours from Long Island. Something I can actually bring up when I call."
+        ]
+      },
+      {
+        heading: "Here’s the call I’d make",
+        paragraphs: [
+          "“I saw you’re doing demo days. What does it cost you to get one person to hit your driver? I’m looking at setting something up at a simulator on Long Island where people could try it for a month. If I can get you 25 different golfers to hit it and show you how many buy, would you pay $500 to try it?”",
+          "I made those numbers up for the example. At $500, the brand is paying $20 per golfer. If two buy, that’s $250 per customer. Maybe that works for them. Maybe it’s way too expensive. I’d much rather find that out on Tuesday than after I’ve spent three months signing up simulators.",
+          "I still have to pay the simulator, get the club there, track trials and figure out who covers damage. I’d agree on those details, a way to attribute orders and what happens if we fall short before taking anyone’s money."
+        ]
+      },
+      {
+        heading: "How I’d get from one to ten",
+        paragraphs: [
+          "If somebody likes it, I’d put one location, one price and a start date in writing and ask them to book it. Then I’d take the same offer to the rest of the list.",
+          "Let’s say ten calls get me one paying customer. I’d ask the other nine what held them up. If six tell me they need a fitter there, I’d test one Saturday with a fitter before pitching another month of unattended demos.",
+          "The question I’d care about at the end of the month is whether the first brand wants to pay me again. If they do, I’ve got a result I can ask their permission to share on the next ten calls.",
+          "Try it with your own idea. Write down the name of the first person you’d call tomorrow and the dollar amount you’d ask for. Which one took you longer?"
+        ],
+        links: [
+          {
+            label: "Watch the original golf idea",
+            href: "https://www.instagram.com/reel/DgtJCKtBUYX/"
+          },
+          {
+            label: "Watch my first ten customers video",
+            href: "https://www.youtube.com/shorts/VF2aGqXkUdI"
+          }
+        ]
+      }
+    ],
+    download: {
+      href: "/downloads/guides/first-ten-customers.txt",
+      label: "Get the first ten customers worksheet",
+      id: "first-ten-customers",
+      intro: "Use this free worksheet to plan your calls and track who agrees to pay. Copy it into your notes or save it as a text file."
+    },
+    related: [
+      "building-and-selling-companies"
+    ]
+  },
+  ...merchGuides,
+  merchPricing,
   {
     slug: "merch-is-media",
     title: "Merch Is Media—When People Actually Want It",

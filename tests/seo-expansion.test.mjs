@@ -30,7 +30,7 @@ test("sitemap uses stable dates and includes every owned route", async () => {
   ]);
   assert.doesNotMatch(sitemap, /new Date\s*\(/);
   for (const route of ["/about", "/newsletter", "/insights", "/companies"]) assert.match(sitemap, new RegExp(route));
-  assert.equal((insights.match(/slug: "/g) || []).length, 4);
+  assert.equal((insights.match(/slug: "/g) || []).length, 5);
   assert.equal((companies.match(/slug: "/g) || []).length, 3);
 });
 
@@ -91,8 +91,8 @@ test("company records use one source and cite acquisition claims", async () => {
   assert.doesNotMatch(content, /Investor and operator helping Cyndra/);
   assert.match(companies, /bda-acquires-harper-plus-scott/);
   assert.match(companies, /official site/);
-  assert.match(site, /home: "2026-09-07"/);
-  assert.match(site, /about: "2026-09-07"/);
+  assert.match(site, /home: "2026-12-09"/);
+  assert.match(site, /about: "2026-12-09"/);
 });
 
 test("social image is a real, correctly sized JPEG artifact", async () => {
@@ -106,7 +106,7 @@ test("social image is a real, correctly sized JPEG artifact", async () => {
 
 test("analytics events never include the subscriber email value", async () => {
   const signup = await read("src/components/signup-form.tsx");
-  assert.match(signup, /track\("newsletter_signup"/);
+  assert.match(signup, /track\("newsletter_signup_click"/);
   assert.doesNotMatch(signup, /track\([^\n]*email/);
 });
 
@@ -118,4 +118,28 @@ test("accessibility overrides address audited contrast and visible-name issues",
   assert.match(css, /\.short-card \.platform\{color:#9fc4e3\}/);
   assert.match(css, /\.closing \.kicker\{color:#fff\}/);
   assert.match(nav, /MSC —/);
+});
+
+test("the Google profile, public biography and press download identify the same founder", async () => {
+  for (const file of ["src/app/layout.tsx", "src/app/about/page.tsx", "public/llms.txt", "public/llms-full.txt"]) {
+    assert.ok((await read(file)).includes("https://profile.google/@michaelscottcohen_official"), file);
+  }
+  const bio = (await read("public/downloads/media/michael-scott-cohen-biography.txt")).replace(/\s+/g, " ");
+  const description = (await read("src/lib/site.ts")).match(/SHORT_BIO = "([^"]+)"/)[1];
+  assert.ok(bio.includes(description));
+  assert.match(bio, /Blue Monkey Beverage acquired Local Weather in 2026/);
+});
+
+test("readers can reach the first customer guide, worksheet, and existing newsletter samples", async () => {
+  const slug = "how-to-find-your-first-ten-customers";
+  for (const file of ["src/app/page.tsx", "src/app/newsletter/page.tsx", "src/lib/insights.ts", "public/llms.txt"]) {
+    assert.ok((await read(file)).includes(slug), file);
+  }
+  const sheet = await read("public/downloads/guides/first-ten-customers.txt");
+  assert.equal((sheet.match(/Name and company/g) || []).length, 10);
+  assert.ok(sheet.includes(slug));
+  const page = await read("src/app/newsletter/page.tsx");
+  assert.match(page, /id="selected-issues"/);
+  assert.match(page, /<SignupForm /);
+  assert.ok((page.match(/kit\.com\/posts\//g) || []).length >= 3);
 });

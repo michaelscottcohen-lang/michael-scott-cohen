@@ -5,13 +5,28 @@ export const profile = {
   monogram: "MSC",
   location: "New York",
   headline: "Founder, operator, and investor",
-  intro: "I’m a New York entrepreneur and operator. I’ve built in branded merchandise and CPG, and I’m now exploring what AI makes possible.",
+  intro: "I co-founded two very different businesses. Harper+Scott makes merchandise for brands. Local Weather makes sports drinks. BDA acquired Harper+Scott in 2025 and Blue Monkey Beverage acquired Local Weather in 2026.",
 };
 
 export const proof = [
-  { value: "3", label: "Exits", detail: "Companies built through acquisition" },
-  { value: "$57.5M", label: "Harper+Scott valuation", detail: "Reported by Business Insider" },
-  { value: "2023", label: "Entrepreneur of the Year", detail: "Advertising Specialty Institute" },
+  {
+    value: "2023",
+    label: "ASI Distributor Entrepreneurs of the Year",
+    detail: "Awarded to Michael Scott Cohen and Jon Alagem.",
+    href: "https://members.asicentral.com/news/web-exclusive/july-2023/distributor-entrepreneurs-of-the-year-2023-jon-alagem-michael-scott-cohen-harper-plus-scott/",
+  },
+  {
+    value: "2025",
+    label: "BDA acquires Harper+Scott",
+    detail: "Announced by BDA in September.",
+    href: "https://www.prnewswire.com/news-releases/bda-acquires-harper--scott-to-bolster-creative-capabilities-and-global-network-302547478.html",
+  },
+  {
+    value: "2026",
+    label: "Blue Monkey acquires Local Weather",
+    detail: "Announced by Blue Monkey Beverage in March.",
+    href: "https://www.prnewswire.com/news-releases/blue-monkey-beverage-acquires-local-weather-sports-drink-302702909.html",
+  },
 ] as const;
 
 // Direct publication URLs verified through public search results on July 28, 2026.
@@ -74,10 +89,6 @@ export const watch = [
 // Exact opening text and direct URLs verified through public search results on July 28, 2026.
 export const linkedInPosts = [
   {
-    excerpt: "I haven’t personally made $100 million. I’ve sold businesses collectively…",
-    href: "https://www.linkedin.com/posts/mcohen3_i-havent-personally-made-100-million-activity-7486782933283008512-kPlj",
-  },
-  {
     excerpt: "I wish I had Delta Air Lines CEO Ed Bastian’s cell number.",
     href: "https://www.linkedin.com/posts/mcohen3_i-wish-i-had-delta-air-lines-ceo-ed-bastian-activity-7483620137561161728-rWqi",
   },
@@ -97,5 +108,7 @@ export const nav = [
   { label: "About", href: "/about" },
   { label: "Insights", href: "/insights" },
   { label: "Companies", href: "/companies" },
+  { label: "Book", href: "/book" },
+  { label: "Book resources", href: "/book-resources" },
   { label: "Watch", href: "/#watch" },
 ] as const;

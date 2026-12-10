@@ -49,7 +49,7 @@ export default function InsightsPage() {
           ))}
         </section>
         <section className="content-shell inline-cta">
-          <div><p className="content-kicker">The Operator’s Note</p><h2>Get the next useful detail.</h2><p>One real decision from building, operating, investing in, or selling companies.</p></div>
+          <div><p className="content-kicker">The Operator’s Note</p><h2>Get my next note on Sunday.</h2><p>I write about finding customers, building companies and deciding when to sell.</p></div>
           <SignupForm id="insights-email" variant="button" label="Subscribe free" />
         </section>
       </main>

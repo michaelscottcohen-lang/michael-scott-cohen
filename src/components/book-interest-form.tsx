@@ -17,7 +17,7 @@ const kitOptions = {
   settings: {
     after_subscribe: {
       action: "message",
-      success_message: "Thanks for your interest in the book. Check your inbox to confirm book updates and The Operator's Note, my weekly newsletter. No payment or reservation is required.",
+      success_message: "Thanks! Check your inbox to confirm book updates and The Operator's Note, my weekly newsletter. The book is available now on Amazon. This signup does not purchase or reserve a copy.",
       redirect_url: "",
     },
     analytics: {},
