@@ -1,5 +1,6 @@
 import { merchGuides } from "./merch-guides";
 import { merchPricing } from "./merch-pricing";
+import { CONTENT_DATES } from "./site";
 
 export type InsightSection = {
   heading: string;
@@ -26,6 +27,70 @@ export type Insight = {
 };
 
 export const insights: readonly Insight[] = [
+  {
+    slug: "how-to-keep-running-your-business-while-selling-it",
+    title: "How to Keep Running Your Business While You’re Selling It",
+    description: "Michael Scott Cohen shares what he learned selling Harper+Scott to BDA, with a practical checklist for protecting your team and customers during due diligence.",
+    eyebrow: "Founder operations",
+    published: CONTENT_DATES.sellingGuide,
+    readTime: "4 min read",
+    lede: "Before BDA bought Harper+Scott, I let its CEO speak with some of our clients. I was nervous about it. Those were relationships we’d spent years building, and the business still had to earn their trust if the deal fell apart.",
+    sections: [
+      {
+        heading: "Put your people and clients first",
+        anchor: "people-and-clients-first",
+        paragraphs: [
+          "During due diligence, our priority was to take care of our people and our clients first. If the deal died, we wanted to come back to a business that was still healthy. That’s the decision I’d make again.",
+          "Start with the week in front of you. Which customer commitment would you be embarrassed to miss? Which team member is already waiting on a decision from you? Put those on the calendar first. When a buyer’s request comes in, you can see what taking it on would actually displace.",
+        ],
+      },
+      {
+        heading: "Pay attention to how the buyer treats your customers",
+        anchor: "customer-conversations",
+        paragraphs: [
+          "Jay Deutsch and I reached out to clients before BDA’s acquisition of Harper+Scott closed in 2025. I cared about how the new owner would treat the people who had trusted us with their work. The conversations gave Jay a chance to hear directly from them about what mattered.",
+          "If you decide to involve a client, agree with your deal team on who can speak, what you can share, and who will follow up. Go in with a question worth asking. I’d start with, ‘What do you count on us for that would be hardest to replace?’ Listen carefully to the answer and to what the buyer asks next.",
+        ],
+        links: [
+          { label: "Hear the Harper+Scott acquisition conversation on ASI’s Promo Insiders", href: "https://members.asicentral.com/news/podcast/promo-insiders/promo-insiders-inside-bda-s-acquisition-of-harper-plus-scott/" },
+        ],
+      },
+      {
+        heading: "Give the buyer’s requests an owner and a time",
+        anchor: "due-diligence-requests",
+        paragraphs: [
+          "I’d ask one person to keep a list of buyer requests, who can answer each one, and when the answer is due. Set aside time to work through the list. If something genuinely needs a same-day answer, you can handle it without making every other request an emergency.",
+          "Give customer work the same clarity. Write down who can make a call on a delivery, a staffing gap, or an unhappy account while you’re in a deal meeting. Make sure that person knows they own the decision and when they should bring you in.",
+          "I also co-founded Local Weather, a sports drink brand that Blue Monkey Beverage acquired in 2026. In beverages, one priority might be getting enough cases to a retailer for a launch. In branded merchandise, it might be getting a custom order to an event on time. Start with the commitment your customer has built their plans around.",
+        ],
+        links: [
+          { label: "Read Blue Monkey Beverage’s Local Weather acquisition announcement", href: "https://www.prnewswire.com/news-releases/blue-monkey-beverage-acquires-local-weather-sports-drink-302702909.html" },
+          { label: "Try the free sale readiness exercise", href: "/tools/ready-to-sell" },
+        ],
+      },
+      {
+        heading: "Use this checklist on Monday",
+        anchor: "weekly-checklist",
+        paragraphs: [
+          "Take 15 minutes before the week fills up. Write the answers down with the people who will do the work.",
+        ],
+        bullets: [
+          "List up to three customer or team commitments you need to keep this week. Put a name and a deadline next to each one.",
+          "Pick the decisions someone else can make while you’re in buyer meetings. Tell them what they can decide and when to call you.",
+          "Assign one person to track buyer requests. Set the next time you’ll review the list together.",
+          "For any planned client conversation about the deal, agree on the participants, what can be shared, and the follow-up owner.",
+          "Ask what would need your attention on Monday if the deal stopped on Friday. Do that work while you still have this week.",
+        ],
+      },
+    ],
+    download: {
+      href: "/downloads/guides/running-the-business-during-a-sale.txt",
+      label: "Download the weekly checklist",
+      id: "running-the-business-during-a-sale",
+      intro: "Use this checklist with your team before buyer meetings take over the week.",
+    },
+    related: ["building-and-selling-companies"],
+  },
   {
     slug: "how-to-find-your-first-ten-customers",
     title: "How I’d find my first ten customers",
@@ -185,6 +250,7 @@ export const insights: readonly Insight[] = [
     published: "2026-09-07",
     readTime: "6 min read",
     lede: "An acquisition is an outcome, not a complete explanation. The useful lessons live in the decisions, constraints, relationships, and mistakes that produced it.",
+    related: ["how-to-keep-running-your-business-while-selling-it"],
     sections: [
       {
         heading: "Outcomes are receipts, not instructions",

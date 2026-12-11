@@ -30,7 +30,7 @@ test("sitemap uses stable dates and includes every owned route", async () => {
   ]);
   assert.doesNotMatch(sitemap, /new Date\s*\(/);
   for (const route of ["/about", "/newsletter", "/insights", "/companies"]) assert.match(sitemap, new RegExp(route));
-  assert.equal((insights.match(/slug: "/g) || []).length, 5);
+  assert.equal((insights.match(/slug: "/g) || []).length, 6);
   assert.equal((companies.match(/slug: "/g) || []).length, 3);
 });
 

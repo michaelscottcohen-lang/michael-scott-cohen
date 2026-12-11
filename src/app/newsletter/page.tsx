@@ -63,6 +63,11 @@ export default function NewsletterPage() {
           <p className="form-note">Free every Sunday. Unsubscribe anytime.</p>
         </section>
         <section className="content-shell content-note">
+          <h2>When a buyer’s requests start filling your week</h2>
+          <p>Before BDA acquired Harper+Scott, I let its CEO talk to some of our clients. Here’s what I wanted to learn from those conversations and how I’d protect the work my team still had to deliver.</p>
+          <Link className="text-link" href="/insights/how-to-keep-running-your-business-while-selling-it">Read the guide and get the weekly checklist <span aria-hidden="true">→</span></Link>
+        </section>
+        <section className="content-shell content-note">
           <p><Link className="text-link" href="/tools">Explore the free founder tools →</Link></p><h2>Who would you call first?</h2>
           <p>Say you want to put demo clubs in golf simulators. You could spend a month getting ten simulator owners on board and still have zero customers. In this version of the business, the golf brand pays. I’d call the person who runs demos for that brand first.</p>
           <Link className="text-link" href="/insights/how-to-find-your-first-ten-customers">Read the example and get my first ten customers worksheet <span aria-hidden="true">→</span></Link>

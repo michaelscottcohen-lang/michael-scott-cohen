@@ -6,8 +6,9 @@ export const SHORT_BIO = "Michael Scott Cohen is a serial entrepreneur and opera
 export const CONTENT_DATES = {
   home: "2026-12-09",
   about: "2026-12-09",
-  newsletter: "2026-12-09",
+  newsletter: "2026-12-10",
   founderGuide: "2026-12-09",
+  sellingGuide: "2026-12-10",
   seoExpansion: "2026-09-07",
   buyerGuides: "2026-11-03",
   merchStoreGuide: "2026-11-22",
